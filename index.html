@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#f6f8f7">
-<meta name="description" content="SOSP、OSDI 和 ATC 2026 论文研读卡片，涵盖模型推理与 KV 缓存、内存与 CXL、存储与文件系统。">
-<title>系统论文研读 · SOSP / OSDI / ATC 2026 · 101 篇论文卡片</title>
+<meta name="description" content="万邵昆 · Shaokun Wan | 厦门大学计算机科学与技术专业博士生，研究存储系统、数据压缩和分层内存管理。">
+<title>万邵昆 · Shaokun Wan | 个人主页</title>
 <style>:root{--back:#f6f8f7;--ink:#192929;--text:#344747;--muted:#607372;--line:#dce4e1;--soft:#e9edeb;--green:#086b57;--g1:#146c56;--g2:#514b97;--g3:#93471c;--sans:Inter,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;--sticky:78px;color-scheme:light}
 *{box-sizing:border-box}
 body{background:var(--back);margin:0;font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased}
@@ -271,9 +271,166 @@ h4{font-size:15px;margin-bottom:4px}
 @media screen and (max-width:735px){.bar{grid-template-columns:minmax(0,1fr) 99px 40px}.search{grid-column:auto}.search input{font-size:13px}.bar .select select{font-size:13px}}
 @media screen and (max-width:520px){.bar{grid-template-columns:1fr 42px}.search{grid-column:1/-1}.bar .select select{padding-left:11px}.bar .select .i{right:11px}}
 </style>
+<style>#papers{height:0}
+#library,#papers:target~#homepage,html:not(.english) .en-US,html.english .zh{display:none!important}
+#papers:target~#library{display:block!important}
+#homepage{--inkh:#102f2b;--faded:#49615b;--muteline:#d9e0db;--pine:#126653;--clay:#af5225;background:#fafaf6;color:var(--inkh);font:16px/1.75 "Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif}
+#homepage *{min-width:0}
+.hshell{width:min(88%,1110px);margin:auto}
+.hmast,.hsign,.hnav,.hbuttons,.hfoot,#homepage h2,.hopen,.hlibrary{display:flex;align-items:center}
+.hmast{min-height:86px;border-bottom:1px solid var(--muteline);gap:44px}
+#homepage a:hover{text-decoration:none}
+.hsign{font:700 21px/1.15 Georgia,"Times New Roman",serif;letter-spacing:-.65px;gap:12px;color:var(--inkh)}
+.hsign svg{width:35px}
+.hnav{gap:36px;margin-left:auto}
+.hnav a,#lang-switch{font-size:14px;font-weight:550;color:#2c4641}
+.hnav a:hover,#lang-switch:hover{color:var(--clay)}
+#lang-switch{border-radius:20px;border:1px solid #cdd7d0;padding:4px 12px;font:600 12px/23px var(--sans)}
+#lang-switch svg{width:16px}
+.hhero{display:grid;grid-template-columns:1.46fr 1fr;align-items:center;gap:4%;padding:62px 0 64px}
+.labelh,.hconf,.hhno,.hyear{font:600 12px/1.6 var(--mono);letter-spacing:.11em}
+.labelh{display:flex;align-items:center;gap:12px;color:var(--pine);letter-spacing:.16em}
+.labelh:before{content:"";width:27px;height:2px;background:#ce6732}
+#homepage h1{font-size:clamp(49px,4.8vw,70px);letter-spacing:.015em;line-height:1.32;font-weight:700;margin:15px 0 14px;color:#102f2b}
+#homepage .altname{font:italic 400 clamp(25px,2.35vw,36px)/1.3 Georgia,"Times New Roman",serif;letter-spacing:-.03em;white-space:nowrap;color:#316f61}
+.english #homepage h1{font:normal 500 clamp(46px,4.8vw,70px)/1.2 Georgia,serif;letter-spacing:-.05em}
+.english #homepage .altname{font:500 22px/1.4 var(--sans);letter-spacing:.08em}
+.hposition{font-weight:620;color:#23493f;font-size:17px;line-height:1.65}
+.hbio{color:var(--faded);margin:17px 0 27px;max-width:37em;line-height:1.95;letter-spacing:.012em}
+.hbuttons{flex-wrap:wrap;gap:12px}
+.hbuttons a,.hopen{gap:14px;font-weight:600;line-height:1.4;color:var(--inkh);border:1px solid #c5d0ca;border-radius:8px;padding:12px 19px;font-size:14px;justify-content:center}
+.hbuttons a:hover{background:#ebefe9}
+.hbuttons .hprimary{background:var(--inkh);color:white;border-color:var(--inkh)}
+.hbuttons .hprimary:hover{background:var(--pine)}
+.hbuttons svg,.hresearch svg{stroke:currentColor;fill:none;stroke-linejoin:round;stroke-linecap:round;stroke-width:1.8;width:17px}
+.hgraphic svg{width:100%;display:block;height:auto}
+.hsection{border-top:1px solid var(--muteline);padding:37px 0 50px}
+#homepage h2{gap:15px;font-size:23px;line-height:1.48;letter-spacing:.015em;margin-bottom:27px}
+.hhno{color:var(--clay);font-size:13px;letter-spacing:.05em;line-height:1;border-right:1px solid #bccec6;padding-right:14px}
+.hresearch{display:grid;grid-template-columns:repeat(3,1fr)}
+.hresearch>div{padding:0 clamp(23px,3vw,45px);border-left:1px solid var(--muteline)}
+.hresearch>div:first-child{padding-left:0;border:0}
+.hresearch>div:last-child{padding-right:0}
+.hresearch svg{display:block;width:33px;color:var(--pine);margin-bottom:15px}
+#homepage h3{font:650 18px/1.55 var(--sans);letter-spacing:.006em}
+.hresearch p,.hpaper p,.hlibrary p{font-size:15px;line-height:1.88;color:var(--faded);margin-top:8px}
+.hpaper{display:grid;grid-template-columns:85px 1fr 75px;gap:22px;align-items:start}
+.hyear{font-size:16px;letter-spacing:0;color:var(--pine);padding-top:3px}
+#homepage .hpaper h3{font:600 19px/1.5 "Segoe UI",Arial,sans-serif;max-width:74ch}
+.hpaper h3 a{display:inline;color:var(--inkh)}
+#homepage .hpaper h3 a:hover{color:var(--pine);text-decoration:underline}
+.hpaper strong{color:var(--inkh);font-weight:680}
+.hpaper .hvenue{margin-top:2px;font:italic 16px/1.6 Georgia,serif}
+.hdoi{border:1px solid #c5d4cd;padding:5px 10px;justify-content:center;font-size:13px;border-radius:7px;font-weight:600}
+.hdoi:hover{background:#ebf2ed}
+.hlibrary{color:white;border-radius:16px;background:#123f36;justify-content:space-between;gap:30px;padding:34px 40px}
+.hlibrary:hover{background:#154a40}
+.hconf{color:#a5d9c9}
+#homepage .hlibrary h3{font-size:24px;margin-top:9px}
+.hlibrary p{color:#e1eee9;margin-top:4px;max-width:670px}
+.hlines{font-size:13px;color:#bfd8d0;margin-top:16px}
+#homepage .hopen{flex:none;color:var(--inkh);background:#fcfbf2;border-color:#fcfbf2}
+.hfoot{border-top:1px solid var(--muteline);justify-content:space-between;padding:25px 0 35px;font-size:13px;color:var(--faded)}
+.hback{background:#143f38;font-size:13px;padding:7px 0}
+.hback a{display:flex;color:#f7faf6;width:min(93%,1370px);margin:auto}
+@media(max-width:930px){
+ .hshell{width:91%}.hmast{gap:26px}.hnav{gap:20px}.hhero{grid-template-columns:1.68fr 1fr;gap:2%;padding:45px 0}
+ .hbio{font-size:15.5px}.hposition{font-size:16px}.hpaper{grid-template-columns:52px 1fr 65px;gap:14px}.hlibrary{padding:30px}
+ .english #homepage .altname{display:block;margin-top:5px}
+}
+@media(max-width:730px){
+ .hshell{width:90%}.hmast{flex-wrap:wrap;gap:0;padding:17px 0 12px}.hsign{font-size:20px}
+ #lang-switch{margin-left:auto}.hnav{width:100%;order:3;justify-content:space-between;margin-top:15px;gap:8px}.hnav a{font-size:14px}
+ .hhero{position:relative;display:block;padding:44px 0 43px}.hgraphic{position:absolute;right:-1%;top:24px;width:32%;max-width:145px;pointer-events:none}
+ #homepage h1,.english #homepage h1{font-size:43px;line-height:1.15;margin:17px 0 20px}
+ #homepage .altname,.english #homepage .altname{font-size:24px;display:block;margin-top:7px}
+ .english #homepage h1{font-size:clamp(30px,6vw,41px)}.english #homepage .altname{font-size:18px}.english .hgraphic{width:26%;top:42px}
+ .hposition{font-size:15px}.hbio{margin:14px 0 24px;font-size:15px}.labelh{font-size:11px}
+ .hsection{padding:28px 0 33px}#homepage h2{font-size:21px;margin-bottom:21px}
+ .hresearch{display:block}.hresearch>div,.hresearch>div:first-child,.hresearch>div:last-child{padding:0 0 0 44px;border:0;position:relative}
+ .hresearch>div+div{margin-top:24px}.hresearch svg{position:absolute;left:0;top:1px;width:28px}.hresearch p{margin-top:6px}#homepage h3{font-size:17px}
+ .hpaper{display:block;position:relative}.hyear{margin-bottom:12px}.hdoi{position:absolute;right:0;top:0;padding:2px 8px}
+ #homepage .hpaper h3{font-size:18px}.hpaper p{font-size:14.5px}
+ .hlibrary{display:block;padding:24px 21px}.hopen{display:inline-flex;margin-top:22px}.hconf{font-size:11px}.hlines{line-height:1.9}#homepage .hlibrary h3{font-size:21px}.hfoot{font-size:12px}
+}
+@media(max-width:375px){.english .hgraphic{display:none}.hnav a{font-size:12.5px}.hposition{font-size:14px}.hbuttons a{padding:11px 15px}}
+@media print{.hnav,.hbuttons,.hback,#lang-switch{display:none!important}.hhero{padding:24px 0}.hsection{break-inside:avoid;padding:18px 0}.hlibrary{print-color-adjust:exact}}
+
+</style>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 4.3A1.3 1.3 0 0 1 7.3 3h9.4A1.3 1.3 0 0 1 18 4.3V21l-6-4-6 4z"/></symbol><symbol id="i-cards" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="8" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="15" width="7" height="6" rx="1.5"/></symbol><symbol id="i-route" viewBox="0 0 24 24"><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="6" r="2.5"/><path d="M8 18h9a3 3 0 0 0 0-6H7a3 3 0 0 1 0-6h9"/></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.4" stroke-width="2.3"/></symbol><symbol id="i-print" viewBox="0 0 24 24"><path d="M6 8V3h12v5M6 17H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v7H6zm12-3h.2"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.75" cy="10.75" r="7.5"/><path d="m16.25 16.25 5 5"/></symbol><symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4.5 21v-2A5.5 5.5 0 0 1 10 13.5h4a5.5 5.5 0 0 1 5.5 5.5v2"/></symbol><symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="i-out" viewBox="0 0 24 24"><path d="M14 4h6v6m0-6L10 14M10 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"/></symbol><symbol id="i-list" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13"/><path d="M3 5h.2M3 12h.2M3 19h.2" stroke-width="3"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol><symbol id="i-left" viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></symbol><symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.05 6.35 7 1.02-5.04 4.93 1.18 6.93L12 18 5.81 21.23 7 14.3 1.95 9.37l7-1.02z" fill="currentColor" stroke="none"/></symbol><symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16H3a1 1 0 0 1-1-1V4a2 2 0 0 1 2-2h11a1 1 0 0 1 1 1v1"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.5 5L20 6"/></symbol><symbol id="i-top" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2Zm0 0v15"/></symbol><symbol id="i-repo" viewBox="0 0 24 24"><path d="M3 4h18v5H3zm2 5v11h14V9M10 13h4"/></symbol><symbol id="i-mem" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 2v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3M9 19v3m6-3v3M9 9h6v6H9z"/></symbol><symbol id="i-tip" viewBox="0 0 24 24"><path d="M9 17q0-2-2-4a7 7 0 1 1 10 0q-2 2-2 4zm1 4h4"/></symbol><symbol id="i-paper" viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5zM14 3v5h5m-10 4h6m-6 4h5"/></symbol><symbol id="i-redo" viewBox="0 0 24 24"><path d="M3.5 10A8.5 8.5 0 1 1 5 17m-2-13v6h6"/></symbol></defs></svg>
+<div id="papers" aria-hidden="true"></div>
+<div id="homepage">
+ <div class="hshell" id="about">
+  <div class="hmast">
+   <a class="hsign" href="#about" aria-label="Shaokun Wan · 主页"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#143f38"/><path d="m7 12 6 17 7-14 7 14 6-17" stroke="#f6f6eb" stroke-width="3.4" stroke-linejoin="round"/><path d="m17 9 3-3 3 3-3 3z" fill="#f8ab63"/></svg>Shaokun Wan</a>
+   <div class="hnav" role="navigation" aria-label="Main">
+    <a href="#research"><span class="zh">研究方向</span><span class="en-US">Research</span></a>
+    <a href="#papers"><span class="zh">论文研读</span><span class="en-US">Reading notes</span></a>
+   </div>
+   <button id="lang-switch" type="button" class="needsjs"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 4 5 14 0 18-5-4-5-14 0-18Z"/></svg><span class="zh">EN</span><span class="en-US">中文</span></button>
+  </div>
+  <main>
+   <section class="hhero">
+    <div>
+     <div class="labelh">COMPUTER SYSTEMS</div>
+     <h1><span class="zh">万邵昆</span><span class="en-US">Shaokun Wan</span> <span class="altname"><span class="zh">Shaokun Wan</span><span class="en-US">万邵昆</span></span></h1>
+     <p class="hposition"><span class="zh">厦门大学 · 计算机科学与技术专业博士生</span><span class="en-US">PhD Student in Computer Science and Technology, Xiamen University</span></p>
+     <p class="hbio zh">我研究存储系统与内存管理。硕士期间，我在南昌大学研究备份数据的去重与差量压缩。现在，我关注大模型的不同版本如何共享权重，以及应用在内存不足时如何减少等待数据的时间。</p>
+     <p class="hbio en-US">I study storage systems and memory management. During my master’s at Nanchang University, I worked on deduplication and delta compression for backups. My current research explores how model versions can share weights and how to reduce I/O stalls under memory pressure.</p>
+     <div class="hbuttons">
+      <a class="hprimary" href="#research"><span class="zh">研究方向</span><span class="en-US">Research</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+      <a href="https://github.com/xwan-source" target="_blank" rel="noopener noreferrer">GitHub <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+     </div>
+    </div>
+    <div class="hgraphic" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 370" fill="none" stroke-linejoin="round" stroke-linecap="round"><defs><pattern id="dotpattern" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r=".95" fill="#A0BBB1"/></pattern><linearGradient id="plate" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e3f1e8"/><stop offset="1" stop-color="#b8dccd"/></linearGradient></defs>
+<rect width="425" height="350" x="15" y="12" rx="105" fill="url(#dotpattern)" opacity=".6"/>
+<path d="M73 263 231 178 396 263 231 350Z" fill="#b1cac0" opacity=".29"/>
+<g stroke="#638f80" stroke-width="1.1" stroke-dasharray="3 5"><path d="M78 114v145M380 114v145M229 32v303M132 60l245 128-251 133M332 60 80 190l254 131"/></g><g transform="translate(230.00 242.00)" stroke="#245f52" stroke-width="1.05"><path d="M-151 0l151 77.01v13l-151 -77.01Z" fill="#9bcbb9"/><path d="M0 77.01l151 -77.01v13L0 90.01Z" fill="#43806e"/><path d="M-151 0 0 -77.01 151 0 0 77.01Z" fill="url(#plate)"/></g><g transform="translate(230.00 175.88)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(202.00 190.16)" stroke="#1b574a" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#326f60"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#16483d"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#418677"/></g><g transform="translate(174.00 204.44)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(146.00 218.72)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(118.00 233.00)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(258.00 190.16)" stroke="#1b574a" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#326f60"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#16483d"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#418677"/></g><g transform="translate(230.00 204.44)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(202.00 218.72)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(174.00 233.00)" stroke="#24614c" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#72ad93"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#41816e"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#a6d7c2"/></g><g transform="translate(146.00 247.28)" stroke="#1b574a" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#326f60"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#16483d"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#418677"/></g><g transform="translate(286.00 204.44)" stroke="#24614c" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#72ad93"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#41816e"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#a6d7c2"/></g><g transform="translate(258.00 218.72)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(230.00 233.00)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(202.00 247.28)" stroke="#1b574a" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#326f60"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#16483d"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#418677"/></g><g transform="translate(174.00 261.56)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(314.00 218.72)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(286.00 233.00)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(258.00 247.28)" stroke="#1b574a" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#326f60"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#16483d"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#418677"/></g><g transform="translate(230.00 261.56)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(202.00 275.84)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(342.00 233.00)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(314.00 247.28)" stroke="#1b574a" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#326f60"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#16483d"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#418677"/></g><g transform="translate(286.00 261.56)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(258.00 275.84)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(230.00 290.12)" stroke="#24614c" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#72ad93"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#41816e"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#a6d7c2"/></g><circle cx="95" cy="256.8" r="2" fill="#225445"/><circle cx="103" cy="260.88" r="2" fill="#225445"/><circle cx="111" cy="264.96000000000004" r="2" fill="#225445"/><g transform="translate(230.00 173.00)" stroke="#245f52" stroke-width="1.05"><path d="M-151 0l151 77.01v13l-151 -77.01Z" fill="#9bcbb9"/><path d="M0 77.01l151 -77.01v13L0 90.01Z" fill="#43806e"/><path d="M-151 0 0 -77.01 151 0 0 77.01Z" fill="url(#plate)"/></g><g transform="translate(230.00 106.88)" stroke="#1b574a" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#326f60"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#16483d"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#418677"/></g><g transform="translate(202.00 121.16)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(174.00 135.44)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(118.00 164.00)" stroke="#1b574a" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#326f60"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#16483d"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#418677"/></g><g transform="translate(258.00 121.16)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(202.00 149.72)" stroke="#24614c" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#72ad93"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#41816e"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#a6d7c2"/></g><g transform="translate(174.00 164.00)" stroke="#1b574a" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#326f60"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#16483d"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#418677"/></g><g transform="translate(146.00 178.28)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(286.00 135.44)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(230.00 164.00)" stroke="#1b574a" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#326f60"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#16483d"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#418677"/></g><g transform="translate(202.00 178.28)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(174.00 192.56)" stroke="#24614c" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#72ad93"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#41816e"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#a6d7c2"/></g><g transform="translate(314.00 149.72)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(286.00 164.00)" stroke="#1b574a" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#326f60"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#16483d"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#418677"/></g><g transform="translate(258.00 178.28)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(230.00 192.56)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(342.00 164.00)" stroke="#1b574a" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#326f60"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#16483d"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#418677"/></g><g transform="translate(314.00 178.28)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(286.00 192.56)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(230.00 221.12)" stroke="#1b574a" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#326f60"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#16483d"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#418677"/></g><circle cx="95" cy="187.8" r="2" fill="#225445"/><circle cx="103" cy="191.88000000000002" r="2" fill="#225445"/><circle cx="111" cy="195.96" r="2" fill="#225445"/><g transform="translate(230.00 104.00)" stroke="#245f52" stroke-width="1.05"><path d="M-151 0l151 77.01v13l-151 -77.01Z" fill="#9bcbb9"/><path d="M0 77.01l151 -77.01v13L0 90.01Z" fill="#43806e"/><path d="M-151 0 0 -77.01 151 0 0 77.01Z" fill="url(#plate)"/></g><g transform="translate(230.00 37.88)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(174.00 66.44)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(258.00 52.16)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><path d="M178 89.72v-27" stroke="#ae5a29" stroke-dasharray="2 3"/><path d="M226 89.72v-27" stroke="#ae5a29" stroke-dasharray="2 3"/><g transform="translate(202.00 53.72)" stroke="#ae531e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#f8ad60"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#db7531"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#ffca86"/></g><g transform="translate(174.00 95.00)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(146.00 109.28)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(286.00 66.44)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(230.00 95.00)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><path d="M150 132.56v-27" stroke="#ae5a29" stroke-dasharray="2 3"/><path d="M198 132.56v-27" stroke="#ae5a29" stroke-dasharray="2 3"/><g transform="translate(174.00 96.56)" stroke="#ae531e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#f8ad60"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#db7531"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#ffca86"/></g><path d="M262 104.0v-27" stroke="#ae5a29" stroke-dasharray="2 3"/><path d="M310 104.0v-27" stroke="#ae5a29" stroke-dasharray="2 3"/><g transform="translate(286.00 68.00)" stroke="#ae531e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#f8ad60"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#db7531"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#ffca86"/></g><g transform="translate(258.00 109.28)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(230.00 123.56)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(342.00 95.00)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(314.00 109.28)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><g transform="translate(230.00 152.12)" stroke="#578f7e" stroke-width="1.05"><path d="M-24 0l24 12.24v9l-24 -12.24Z" fill="#b4d8c8"/><path d="M0 12.24l24 -12.24v9L0 21.240000000000002Z" fill="#78af98"/><path d="M-24 0 0 -12.24 24 0 0 12.24Z" fill="#f3f8ee"/></g><circle cx="95" cy="118.8" r="2" fill="#225445"/><circle cx="103" cy="122.88" r="2" fill="#225445"/><circle cx="111" cy="126.96" r="2" fill="#225445"/><g stroke="#478370" stroke-width="1.3"><path d="M80 178 42 158v-35l-22-12M380 251l34-18v-70l20-11M230 193v67M230 262v65" stroke-dasharray="3 4"/><path d="M62 264v14m-7-7h14M378 40v16m-8-8h16M94 52v12m-6-6h12"/></g><g fill="#cd6937"><circle cx="20" cy="111" r="3"/><circle cx="434" cy="152" r="3"/><circle cx="230" cy="193" r="3"/><circle cx="230" cy="262" r="3"/></g></svg></div>
+   </section>
+   <section id="research" class="hsection">
+    <h2><span class="hhno">01</span><span class="zh">研究方向</span><span class="en-US">Research interests</span></h2>
+    <div class="hresearch">
+     <div>
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="m3 10 13-7 13 7-13 7zM3 16l13 7 13-7M3 22l13 7 13-7"/><path stroke="#cb652f" d="m11 10 5-2.7 5 2.7-5 2.7Z" fill="#fad4ae"/></svg>
+      <h3><span class="zh">大模型存储</span><span class="en-US">Model storage</span></h3>
+      <p class="zh">同一模型的多个微调版本可以共享哪些权重？我关注张量相似性、无损压缩，以及数据布局对模型加载速度的影响。</p>
+      <p class="en-US">I explore how fine-tuned models can share weights, from tensor similarity and lossless compression to the impact of layout on loading time.</p>
+     </div>
+     <div>
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 7h18v18H7zM11 3v4m5-4v4m5-4v4M11 25v4m5-4v4m5-4v4M3 11h4m-4 5h4m-4 5h4m18-10h4m-4 5h4m-4 5h4"/><path d="M12 12h8v8h-8z" fill="#fad4ae" stroke="#cb652f"/></svg>
+      <h3><span class="zh">分层内存管理</span><span class="en-US">Tiered memory</span></h3>
+      <p class="zh">当多个应用共享 DRAM 和闪存时，提前读取页面能减少多少等待？我研究预取时机、缓存占用与带宽竞争之间的关系。</p>
+      <p class="en-US">I study when prefetching reduces page fault stalls and how it affects memory use and bandwidth contention among applications sharing DRAM and flash.</p>
+     </div>
+     <div>
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="3" width="17" height="17" rx="3"/><rect x="12" y="12" width="17" height="17" rx="3"/><rect x="12" y="12" width="8" height="8" rx="2" fill="#fad4ae" stroke="#cb652f"/></svg>
+      <h3><span class="zh">数据去重与差量压缩</span><span class="en-US">Data reduction</span></h3>
+      <p class="zh">去掉完全重复的数据后，相似的数据块之间仍有冗余。我研究如何利用备份中的局部性找到合适的基准块，兼顾压缩收益与恢复效率。</p>
+      <p class="en-US">I study how locality helps identify promising base chunks for delta compression after deduplication, balancing storage savings with restore performance.</p>
+     </div>
+    </div>
+   </section>
+   <!-- 预留栏目 -->
+   <section class="hsection">
+    <h2><span class="hhno">02</span><span class="zh">论文研读</span><span class="en-US">Reading notes</span></h2>
+    <a href="#papers" class="hlibrary">
+      <div><div class="hconf">SOSP &nbsp; / &nbsp; OSDI &nbsp; / &nbsp; ATC &nbsp; · &nbsp; 2026</div>
+      <h3><span class="zh">系统论文研读笔记</span><span class="en-US">Systems papers · Chinese reading notes</span></h3>
+      <p class="zh">我按研究问题整理了 101 篇论文，每篇笔记概括研究内容和创新点，并附上资料链接。</p>
+      <p class="en-US">My notes on 101 systems papers, grouped by research question, with a summary of each contribution and links to the sources.</p>
+      <div class="hlines"><span class="zh">模型推理与 KV 缓存 48 篇　·　内存与 CXL 29 篇　·　存储与 I/O 24 篇</span><span class="en-US">Inference &amp; KV cache (48) · Memory &amp; CXL (29) · Storage &amp; I/O (24)</span></div>
+      </div>
+      <span class="hopen"><span class="zh">进入论文库</span><span class="en-US">Browse papers</span> →</span>
+    </a>
+   </section>
+  </main>
+  <div class="hfoot"><span>© 2026 &nbsp; Shaokun Wan</span><a href="#about"><span class="zh">返回顶部</span><span class="en-US">Back to top</span> ↑</a></div>
+ </div>
+</div>
+<div id="library"><div class="hback"><a href="#about">←　<span class="zh">返回万邵昆的主页</span><span class="en-US">Back to Shaokun Wan’s homepage</span></a></div>
+
 <header><div class="wrap mainbar">
  <div class="brand"><svg width="40" height="40" aria-hidden="true" viewBox="0 0 40 40"><path fill="#11695a" d="M1 10 20 1l19 9-19 9Z"/><path d="m1 15 19 9 19-9v6l-19 9L1 21Z" fill="#348f78"/><path d="m1 25 19 9 19-9v5l-19 9L1 30Z" fill="#86be9c"/><path d="M13 9.6 20 6l7 3.6-7 3.5Z" fill="#f4cf75"/></svg><h1>系统论文研读</h1><span>2026</span></div>
  <nav class="needsjs" aria-label="阅读视图"><button type="button" data-view="papers" aria-pressed="true"><svg aria-hidden="true" class="i"><use href="#i-cards"/></svg><span>论文库</span><em id="papersN">101</em></button><button type="button" data-view="saved" aria-pressed="false"><svg aria-hidden="true" class="i"><use href="#i-bookmark"/></svg><span>我的收藏</span><em id="savedN">0</em></button></nav>
@@ -921,6 +1078,23 @@ h4{font-size:15px;margin-bottom:4px}
 <div class="links"><a href="https://sigops.org/s/conferences/sosp/2026/schedule.html" target="_blank" rel="noopener noreferrer" class="">SOSP 2026<svg aria-hidden="true" class="i"><use href="#i-out"/></svg></a><a href="https://www.usenix.org/conference/osdi26/technical-sessions/" target="_blank" rel="noopener noreferrer" class="">OSDI 2026<svg aria-hidden="true" class="i"><use href="#i-out"/></svg></a><a href="https://atc.sigops.org/2026/schedule.html" target="_blank" rel="noopener noreferrer" class="">ATC 2026<svg aria-hidden="true" class="i"><use href="#i-out"/></svg></a></div></div></template>
 <button type="button" id="top" class="iconbtn needsjs" title="返回顶部" aria-label="返回顶部"><svg aria-hidden="true" class="i"><use href="#i-top"/></svg></button>
 <div id="message" role="status" aria-live="polite"></div>
+</div>
+<script>
+(()=>{
+const h=document.documentElement,sw=document.getElementById('lang-switch');
+function sync(){
+ const papers=location.hash==='#papers',en=h.classList.contains('english');
+ const pane=document.getElementById('panel');
+ if(!papers&&pane.open)pane.close();
+ h.lang=en&&!papers?'en':'zh-CN';
+ document.title=papers?'系统论文研读 · 2026 | 万邵昆':en?'Shaokun Wan | Computer Systems':'万邵昆 · Shaokun Wan | 个人主页';
+ sw.setAttribute('aria-label',en?'切换为中文':'Switch to English');
+}
+sw.addEventListener('click',()=>{h.classList.toggle('english');sync()});
+window.addEventListener('hashchange',sync);
+sync();
+})();
+</script>
 <script>(()=>{
 'use strict';
 const $=sel=>document.querySelector(sel), $$=sel=>Array.from(document.querySelectorAll(sel));
@@ -1059,14 +1233,14 @@ $$('.topic').forEach(t=>t.onclick=()=>{g=g==t.dataset.g?0:Number(t.dataset.g);re
 q.oncompositionstart=()=>typing=true;q.oncompositionend=()=>{typing=false;applyFilter()};q.oninput=()=>{if(!typing)applyFilter()};
 for (let s of [conf])s.onchange=applyFilter;
 document.addEventListener('keydown',e=>{
- if(e.isComposing||e.ctrlKey||e.metaKey||e.altKey)return;
+ if(location.hash!=="#papers"||e.isComposing||e.ctrlKey||e.metaKey||e.altKey)return;
  if(dialog.open){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();step(e.key==='ArrowRight'?1:-1)}return}
  if(e.key==='/'&&!['INPUT','SELECT','TEXTAREA'].includes(e.target.tagName)){e.preventDefault();q.focus();q.select()}
 });
-function scrollState(){$('#top').classList.toggle('visible',scrollY>450);$('#controls').classList.toggle('stuck',$('#controls').getBoundingClientRect().top<1)}
+function scrollState(){if(location.hash!=="#papers")return;$('#top').classList.toggle('visible',scrollY>450);$('#controls').classList.toggle('stuck',$('#controls').getBoundingClientRect().top<1)}
 $('#top').onclick=()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
 window.addEventListener('scroll',scrollState,{passive:true});
-window.addEventListener('resize',scrollState);
+window.addEventListener('resize',scrollState);window.addEventListener('hashchange',scrollState);
 render();document.body.classList.add('live');scrollState();
 })();
 </script>
